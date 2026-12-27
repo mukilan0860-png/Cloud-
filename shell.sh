@@ -6,7 +6,7 @@
 
       if [ -f $filename ]
       then
-	      echo "touch $filename"
+	      touch $filename
     
       if [ -f $filename ]
       then
