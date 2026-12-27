@@ -6,7 +6,7 @@
 
       if [ -f $filename ]
       then
-	      touch $filename
+	      echo "file is not creat"
     
       if [ -f $filename ]
       then
@@ -17,7 +17,7 @@
       fi
 
       else
-	      echo "file is not creat"
+	      touch $filename
       fi
 
       git init
@@ -25,7 +25,7 @@
       git status
       git commit -m "the file add"
       git log
-      git remote add origin https://github.com/mukilan0860-png/Cloud-.git || git push origin main
+      git remote add origin https://github.com/mukilan0860-png/Cloud-.git || git push origin master
 
 
 
