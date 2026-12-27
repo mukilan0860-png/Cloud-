@@ -25,7 +25,7 @@
       git status
       git commit -m "the file add"
       git log
-      git remote add origin https://github.com/mukilan0860-png/Cloud-.git || git push origin master
+      git push origin master
 
 
 
